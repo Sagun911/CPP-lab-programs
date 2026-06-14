@@ -1,0 +1,113 @@
+Fundamentals (fundamentals.cpp)
+C++
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a = 10, b = 5;
+
+    cout << "Addition: " << a + b << endl;
+    cout << "Subtraction: " << a - b << endl;
+    cout << "Multiplication: " << a * b << endl;
+    cout << "Division: " << a / b << endl;
+
+    return 0;
+}
+2. Control Flow (control_flow.cpp)
+C++
+#include <iostream>
+using namespace std;
+
+int main() {
+    int age;
+    cout << "Enter age: ";
+    cin >> age;
+
+    if(age >= 18)
+        cout << "Eligible to vote";
+    else
+        cout << "Not eligible to vote";
+
+    return 0;
+}
+3. Loops (loops.cpp)
+C++
+#include <iostream>
+using namespace std;
+
+int main() {
+    for(int i = 1; i <= 10; i++) {
+        cout << i << " ";
+    }
+    return 0;
+}
+4. Functions & Recursion (functions_recursion.cpp)
+C++
+#include <iostream>
+using namespace std;
+
+int factorial(int n) {
+    if(n == 0 || n == 1)
+        return 1;
+    return n * factorial(n - 1);
+}
+
+int main() {
+    cout << "Factorial of 5 = " << factorial(5);
+    return 0;
+}
+5. Arrays & Strings (arrays_strings.cpp)
+C++
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    int arr[5] = {10, 20, 30, 40, 50};
+
+    cout << "Array Elements: ";
+    for(int i = 0; i < 5; i++) {
+        cout << arr[i] << " ";
+    }
+
+    string text = "C++ Programming";
+    cout << "\nString: " << text;
+
+    return 0;
+}
+#include <iostream>
+#include <vector>
+using namespace std;
+
+class Student {
+public:
+    string name;
+    int roll;
+
+    Student(string n, int r) {
+        name = n;
+        roll = r;
+    }
+
+    void display() {
+        cout << "Name: " << name << endl;
+        cout << "Roll: " << roll << endl;
+    }
+};
+
+int main() {
+    vector<int> marks = {80, 85, 90};
+
+    cout << "Marks: ";
+    for(int m : marks)
+        cout << m << " ";
+
+    cout << endl;
+
+    Student s("sagun", 2518559);
+    s.display();
+
+    return 0;
+}
+6. Collections & OOP (collections_oop.cpp)
+C++
